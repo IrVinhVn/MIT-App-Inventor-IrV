@@ -163,7 +163,7 @@ Toàn bộ khối lệnh của Screen3. Nút **Nhập lại** xoá trắng hai �
 - **Chạy thử:** chọn **Connect → AI Companion**, mở app MIT AI2 Companion trên điện thoại và quét mã QR.
 - **Xuất file cài đặt:** chọn **Build → Android App (.apk)**. File `.apk` cài được trực tiếp lên điện thoại Android hoặc máy ảo.
 - **Mã QR sau khi build:** quét để tải thẳng file `.apk` về điện thoại. Mã chỉ dùng được khoảng 2 giờ.
-- **Xuất mã nguồn:** chọn **Projects → Export selected project (.aia) to my computer**. Mã nguồn của bài là file [GiaiPT.aia](GiaiPT.aia), mở lại bằng **Projects → Import project (.aia) from my computer**.
+- **Xuất mã nguồn:** chọn **Projects → Export selected project (.aia) to my computer**. Mã nguồn của bài là file [GiaiPhuongTrinh.aia](GiaiPhuongTrinh.aia), mở lại bằng **Projects → Import project (.aia) from my computer**.
 
 ## Đánh giá
 
